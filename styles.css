@@ -127,3 +127,39 @@ a { color: inherit; text-decoration: none; }
   .why-inner { grid-template-columns: 1fr; gap: 32px; }
   .strip-inner { justify-content: center; }
 }
+
+/* Prominent positioning badge */
+.badge {
+  display: inline-flex; align-items: center; gap: 12px;
+  background: var(--accent-soft); color: var(--accent);
+  border: 2px solid var(--accent);
+  padding: 10px 22px; border-radius: 999px;
+  font-family: "Space Grotesk", sans-serif; font-weight: 700;
+  font-size: clamp(1rem, 2.2vw, 1.35rem);
+  letter-spacing: .02em; margin-bottom: 28px;
+}
+.badge .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px rgba(255,90,54,.25); }
+.btn-large { padding: 18px 40px; font-size: 1.15rem; }
+
+/* Get started page */
+.gs { padding: 90px 0 110px; text-align: center; }
+.gs h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); margin-bottom: 16px; }
+.gs .lead { margin: 0 auto 56px; }
+.options { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; text-align: left; }
+.option {
+  display: flex; flex-direction: column; gap: 12px;
+  background: #fff; border-radius: var(--radius); padding: 36px 32px;
+  border: 2px solid rgba(20,18,31,.06);
+  transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+}
+.option:hover { transform: translateY(-4px); border-color: var(--accent); box-shadow: 0 16px 40px rgba(20,18,31,.08); }
+.option .icon { width: 56px; height: 56px; border-radius: 14px; display: grid; place-items: center; }
+.option .icon svg { width: 28px; height: 28px; fill: #fff; }
+.option h2 { font-size: 1.5rem; }
+.option p { color: var(--muted); flex: 1; }
+.option .go { font-weight: 600; color: var(--accent); }
+.wa .icon { background: #25d366; }
+.cal .icon { background: #006bff; }
+.mail .icon { background: var(--ink); }
+.back { display: inline-block; margin-top: 48px; font-weight: 600; color: var(--muted); }
+.back:hover { color: var(--accent); }

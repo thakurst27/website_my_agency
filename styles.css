@@ -258,7 +258,8 @@ a { color: inherit; text-decoration: none; }
 /* How we work: video editor timeline */
 .ic{width:18px;height:18px;flex:none}
 .ed{border-radius:16px;border:1px solid var(--line);background:var(--surface);padding:0 18px 22px;margin-bottom:40px;box-shadow:0 20px 50px rgba(18,17,24,.07);overflow:hidden}
-.ed-scroll{overflow-x:auto;padding-top:14px}.ed-inner{position:relative;min-width:900px;padding-left:56px}
+.ed-scroll{overflow-x:auto;overflow-y:hidden;padding-top:14px;scrollbar-width:none}.ed-scroll::-webkit-scrollbar{display:none}
+.process .ed-inner{cursor:ew-resize}.ed-inner{position:relative;min-width:900px;padding-left:56px}
 /* ruler with major + minor ticks */
 .ruler{position:relative;height:34px;margin-bottom:12px;border-bottom:1px solid var(--line);
 background:repeating-linear-gradient(90deg,rgba(18,17,24,.18) 0 1px,transparent 1px 2%) bottom/100% 5px no-repeat}
@@ -271,7 +272,7 @@ background:repeating-linear-gradient(90deg,rgba(18,17,24,.18) 0 1px,transparent 
 .clip .ic{color:var(--accent)}
 .clip.last{background:var(--accent);color:#fff;border-color:var(--accent)}.clip.last .ic{color:#fff}
 /* playhead */
-.ph{position:absolute;top:14px;bottom:-8px;left:calc(56px + (100% - 56px) * var(--pos) / 100);width:2px;background:var(--accent);z-index:5;animation:play 10s linear infinite}
+.ph{position:absolute;top:14px;bottom:0;left:calc(56px + (100% - 56px) * var(--pos) / 100);width:2px;background:var(--accent);z-index:5;pointer-events:none}
 .ph span{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--accent);color:#fff;font:600 .66rem Inter;padding:3px 7px;border-radius:5px;white-space:nowrap;font-variant-numeric:tabular-nums}
 .ph::after{content:"";position:absolute;top:4px;left:50%;transform:translateX(-50%);border:6px solid transparent;border-top-color:var(--accent)}
 @keyframes play{from{left:56px}to{left:100%}}

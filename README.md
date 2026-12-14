@@ -8,6 +8,4 @@ To put it live for free, turn on GitHub Pages (Settings > Pages > deploy from th
 
 Before launch, replace these placeholders:
 - Brand name "Connect." in `index.html` and `get-started.html`
-- WhatsApp number `910000000000` in `get-started.html` (country code + number, digits only)
 - Calendly link `https://calendly.com/your-calendly-link` in `get-started.html`
-- Email `hello@example.com` in `get-started.html`

@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261214b">
+  <link rel="stylesheet" href="styles.css?v=20261214c">
 </head>
 <body>
   <header class="nav">
@@ -132,5 +132,23 @@
   </footer>
 
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script>
+    // Timeline playhead: stays put, follows the cursor (or finger) over the timeline.
+    document.querySelectorAll('.process .ed-inner').forEach(function (tl) {
+      var ph = tl.querySelector('.ph'), label = ph && ph.querySelector('span');
+      if (!ph) return;
+      var offset = 56, total = 90; // track header width (px), sequence length (s)
+      function move(e) {
+        var r = tl.getBoundingClientRect();
+        var x = Math.min(Math.max(e.clientX - r.left, offset), r.width);
+        var pct = (x - offset) / (r.width - offset);
+        ph.style.left = x + 'px';
+        var sec = Math.round(pct * total);
+        if (label) label.textContent = '00:' + String(Math.floor(sec / 60)).padStart(2, '0') + ':' + String(sec % 60).padStart(2, '0');
+      }
+      tl.addEventListener('pointermove', move);
+      tl.addEventListener('pointerdown', move);
+    });
+  </script>
 </body>
 </html>

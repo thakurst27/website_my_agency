@@ -299,3 +299,11 @@ background:repeating-linear-gradient(90deg,rgba(18,17,24,.18) 0 1px,transparent 
 @media(max-width:900px){.legend{grid-template-columns:1fr}.chrome .wr{display:none}}
 .chrome .dots i{display:inline-block;width:10px;height:10px;border-radius:50%;background:#d4d1ca;margin-right:6px}
 .chrome .clip.last .cn{color:#fff}.chrome .clip.last .lbl{background:rgba(255,255,255,.45)}
+
+/* Hero typewriter (replaces the glass card) */
+.typewriter{width:100%;max-width:420px}
+.typewriter p{color:var(--muted);font-size:1.1rem;margin-bottom:6px}
+.typewriter .tw{font:800 clamp(2.4rem,4.4vw,3.6rem) Sora;letter-spacing:-.02em;line-height:1.1;display:flex;align-items:center;min-height:1.2em;color:var(--text)}
+.typewriter .caret{display:inline-block;width:4px;height:1em;background:var(--accent);margin-left:6px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.typewriter .caret{animation:none}}

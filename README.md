@@ -8,4 +8,3 @@ To put it live for free, turn on GitHub Pages (Settings > Pages > deploy from th
 
 Before launch, replace these placeholders:
 - Brand name "Connect." in `index.html` and `get-started.html`
-- Calendly link `https://calendly.com/your-calendly-link` in `get-started.html`
